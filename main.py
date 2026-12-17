@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Sorry boss — I woke two hours late with my cat asleep on my face; apparently my snooze button has whiskers and no mercy. Sprinting in.\n"
+ENTRY = "Sorry boss—I woke two hours late with my cat asleep on my face; apparently my snooze button has whiskers and no mercy. Sprinting in.\n"
 
 
 def main():
